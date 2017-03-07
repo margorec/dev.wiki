@@ -1,0 +1,1 @@
+The purpose of this excercise is to read large binary file with (x,y) coordinates and find set of closest and farthest points to the given point in cartesian coordinate system.
