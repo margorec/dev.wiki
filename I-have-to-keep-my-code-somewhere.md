@@ -1,0 +1,1 @@
+I keep here some of my self learning projects. I don't work with github fulltime and not contributing in any opensource projects so far, so dont expect much here.
