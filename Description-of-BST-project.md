@@ -1,4 +1,7 @@
-Launch with : [http://localhost:8080/tree](http://localhost:8080/tree)
+Launch with : 
+`gradle build`
+`java -jar build/libs/BSTwebpapp-0.0.1-SNAPSHOT.jar`
+`[http://localhost:8080/tree](http://localhost:8080/tree)`
 
 The purpose:
 - write entirely in TDD
