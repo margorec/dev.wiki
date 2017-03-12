@@ -1,3 +1,5 @@
+Launch with : [http://localhost:8080/tree](http://localhost:8080/tree)
+
 The purpose:
 - write entirely in TDD
 - play with gradle build
@@ -8,3 +10,4 @@ What should be in project:
 - reference implementation of BST
 - some visualisation
 - UI - idea: by REST operations using Swagger
+
